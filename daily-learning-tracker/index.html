@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>rutuxdev StudyVault</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <h1>rutuxdev StudyVault 🗄️</h1>
+    <button id="themeToggle">🌙</button>
+  </header>
+
+  <div class="glass form">
+    <select id="learnType">
+      <option value="">-- What did you learn? --</option>
+      <option value="DSA">📘 DSA</option>
+      <option value="Aptitude">🧠 Aptitude</option>
+      <option value="Project">🛠️ Project Work</option>
+    </select>
+
+    <input type="date" id="date" />
+    <input type="text" id="topic" placeholder="Topic / Title" />
+    <textarea id="details" placeholder="What you learned / did"></textarea>
+    <textarea id="plan" placeholder="Next Plan"></textarea>
+
+    <button onclick="saveLog()">💾 Save Entry</button>
+  </div>
+
+  <div class="glass search">
+    <input type="date" id="searchDate" />
+    <button onclick="searchByDate()">🔍 Search</button>
+    <button onclick="showAll()">📋 Show All</button>
+  </div>
+
+  <div id="logs" class="logs"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
